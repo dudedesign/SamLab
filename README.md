@@ -1,0 +1,2 @@
+# SamLab
+FLL easy codes
